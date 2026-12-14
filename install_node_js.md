@@ -3,6 +3,7 @@
 Node.js is a **JavaScript runtime environment** that allows you to execute JavaScript outside a web browser.
 
 It is widely used for:
+
 - Backend development with JavaScript and TypeScript.
 - Frontend development with React, Vue, and Angular.
 - Browser automation with Playwright.
@@ -35,7 +36,7 @@ Command 'node' not found
 
 **What is npm?**
 
-npm stands for Node Package Manager. It is used to install JavaScript libraries and development tools.
+Npm stands for Node Package Manager. It is used to install JavaScript libraries and development tools.
 
 For example:
 
@@ -87,7 +88,7 @@ This command downloads and executes the NVM installation script.
 
 For security, you can download and inspect the script before executing it.
 
-Official documentation: [NVM GitHub Repository](https://github.com/nvm-sh/nvm?utm_source=chatgpt.com)
+Official documentation: [NVM GitHub Repository](https://github.com/nvm-sh/nvm)
 
 ### Step 3: Activate NVM
 

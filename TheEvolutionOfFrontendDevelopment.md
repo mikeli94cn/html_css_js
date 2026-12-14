@@ -4,17 +4,9 @@ Frontend development has evolved from writing simple HTML documents into a sophi
 
 The key to understanding its history is to follow the problems developers were trying to solve at each stage: displaying information, creating dynamic pages, managing complex interfaces, improving performance, and simplifying development at scale.
 
-![](https://www.google.com/s2/favicons?domain=https://www.besthub.dev\&sz=32)
-
-BestHub
-
-+1
-
 ## 1. The big picture: seven eras of frontend development
 
 ![10 Famous HTML-only Website Examples · DevPractical](https://images.openai.com/static-rsc-4/nyaSAZnEbfHgv8RnHi5bOV21Pp3LRlC3srGVvRhFQIuasLwx_poWfjP7v3F886MeMSk2uly8MT6tNJ8iY9VUOYfpK2o1SWy2zI0jEvYKxmzHiW3XBQ73wzaK4BY6YymyxZvkJaIyOasW3YhUmdd3dZRWnlHdqlgquxWkdoD0gNw?purpose=inline)
-
-
 
 ### 1. Static Web
 
@@ -24,8 +16,6 @@ HTML documents, hyperlinks, and simple pages.
 
 ![Lissa Explains it All -- HTML Help and Tutorial for Kids](https://images.openai.com/static-rsc-4/L1Co3wCykpq0ouSsIOlOB8icEL_vE4aAya6hkniceD4j__U0cuWR3wjbiIWW88rE12Fbx8RbauK5478bCEPwZBL9Dywd06wEa2zM1X6SJoTLVrKDdo8t_XTOr9Qh2HV8v3hgTE0kRDIL-RWKkZKk6wTlrNPK_itMWYeG7V_3LOA?purpose=inline)
 
-
-
 ### 2. Styled and scripted Web
 
 1995–2004
@@ -33,8 +23,6 @@ HTML documents, hyperlinks, and simple pages.
 CSS, JavaScript, browser scripting, and dynamic server-generated pages.
 
 ![Here's What Gmail Looked Like In 2004, The Year Your Favorite Inbox Was Born](https://images.openai.com/static-rsc-4/u51H2K9erqR3pwvcgOQ9mKm-0DqFAsmbNrI14TGIh2oQAluBDaiYGWGpZL8HEeVhhROxlWefsXFFZsF4vHFJTawfCRLju_LjkDdvOxxRPwV03GufdD8P1CDdCsbTFqJG4jXztRNTm--z7gwyNMefy-_wd3ZTSKngO5yYqIt9-DM?purpose=inline)
-
-
 
 ### 3. Web 2.0 and AJAX
 
@@ -44,8 +32,6 @@ Pages update parts of their content without full reloads.
 
 ![Single Page Applications - Angular vs Knockout](https://images.openai.com/static-rsc-4/RZWb5e401RaDlGbFHctOl-046en13Gpyyo6nZpEPcWVQnyc90WoRxobs5_svcq9O60NMBdCHw7M9ZnhlCWV-qV3tWVrIokebNTOo321aVETTtHXuOOsMVjUJjiFO6-Dm5X8Ut2XgZnFVMMWx9snwE8jML8tZgdlcb5prp6kfloU?purpose=inline)
 
-
-
 ### 4. Single-Page Applications
 
 2010–2015
@@ -53,8 +39,6 @@ Pages update parts of their content without full reloads.
 JavaScript increasingly manages whole applications in the browser.
 
 ![React js online course from SpaceLab](https://images.openai.com/static-rsc-4/MbTo5b37MvdhzKSGmJlI7BcPwsvV0r4G8g356-cJKjSB19mnsKSnmzTVIZ0x1Qr2CbR8MEuimU_AEBz1mvJXuLDAYqXB7baXJqnHU1yCpFd8NlzTpPMJNQboV_EHfMqqwoZzXlmi37q3zV1VUuVxs_K6YQkJv7Er9J36Hy5HvNg?purpose=inline)
-
-
 
 ### 5. Component-driven development
 
@@ -64,8 +48,6 @@ Reusable components, TypeScript, and mature development toolchains.
 
 ![Oyapar — Profesyonel E-Ticaret Otomasyon Paketi](https://images.openai.com/static-rsc-4/CcPGBL8eGL1Rirr2qzvICHr-xkeUxwiqDwCixRQG0XzroEzS9vF4yCwoPYQw2Ez2FrI_U8C3dMM-sqwqp8-qoN51_5Pj-J57HFYUX0eoBsBvbMfVEYxkw7aJpcbFHV7KCBAgVECelY57tnfP5EnJg5Ymr2q8jZTXavwaXQKZ-QU?purpose=inline)
 
-
-
 ### 6. Performance and hybrid rendering
 
 2019–2023
@@ -74,11 +56,9 @@ Static generation, server-side rendering, and better loading performance.
 
 ![Replit Agent Review 2026: Build Entire Apps with a Prompt | TechSifted](https://images.openai.com/static-rsc-4/vS8kc4_RjA2MSRSW_WLgvDCwB3D2tXBvXCbL5ExXCQIeDD6sutz8-5GjXoBAn1dr40FZs849tjYHiIAqfDFFsU7eEVytnP2o_KY1UGGA1B6BNsRTobIAfXNgV02-npjBw9Vef9ukni7twX4MrzDdabF5KPsqW7qQovN8tTr0rI4?purpose=inline)
 
-
-
 ### 7. Modern frontend engineering
 
-2023 onward
+## 2023 onward
 
 Server and client components, advanced CSS, fast tooling, and AI-assisted development.
 
@@ -89,12 +69,6 @@ These dates are approximate. The eras overlap, and older techniques remain usefu
 The original Web was primarily an information-sharing system.
 
 Developers wrote HTML documents containing text, headings, and hyperlinks. A web server returned those files to a browser, which displayed them.
-
-![](https://www.google.com/s2/favicons?domain=https://developer.mozilla.org\&sz=32)
-
-MDN
-
-+1
 
 Typical technologies:
 
@@ -108,11 +82,11 @@ Typical technologies:
 
 The development model was simple:
 
-HTML document stored on server
+## HTML document stored on server
 
-HTTP response
+## HTTP response
 
-Browser displays the document
+## Browser displays the document
 
 The main limitation: changing content generally required fetching another document. The Web was excellent for reading and navigating information, but it was not yet a general-purpose application platform.
 
@@ -125,12 +99,6 @@ Three important developments changed what web pages could do.
 * CSS (1996): made it possible to separate much of a page's visual presentation from its content.
 
 * Server-side programming: technologies such as PHP, ASP, and JSP allowed web servers to generate personalized HTML using application logic and databases.
-
-![](https://www.google.com/s2/favicons?domain=https://developer.mozilla.org\&sz=32)
-
-MDN
-
-+1
 
 The division of responsibilities became clearer:
 
@@ -154,12 +122,6 @@ Previously, a page often had to reload to display updated server data. With AJAX
 
 For example, an email application could retrieve new messages without reloading the entire interface. AJAX became an important foundation for more responsive web applications.
 
-![](https://www.google.com/s2/favicons?domain=https://en.wikipedia.org\&sz=32)
-
-Wikipedia
-
-+1
-
 Important technologies included:
 
 * `XMLHttpRequest`
@@ -176,17 +138,17 @@ The architectural change was significant:
 
 ### Before AJAX
 
-Browser sends request
+## Browser sends request
 
-Server returns a whole page
+## Server returns a whole page
 
 ### With AJAX
 
-Existing page stays active
+## Existing page stays active
 
-JavaScript requests data in the background
+## JavaScript requests data in the background
 
-Only the relevant content updates
+## Only the relevant content updates
 
 The main limitation: as applications grew, manually managing DOM updates, events, and shared state became difficult. Developers needed better ways to organize JavaScript code.
 
@@ -206,23 +168,17 @@ Representative technologies included:
 
 * Browser history APIs and client-side routing
 
-![](https://www.google.com/s2/favicons?domain=https://iaeme.com\&sz=32)
-
-IAEME
-
-+1
-
 The typical architecture became:
 
-Frontend application
+## Frontend application
 
-HTML · CSS · JavaScript framework
+## HTML · CSS · JavaScript framework
 
-HTTP requests and JSON responses
+## HTTP requests and JSON responses
 
-Backend API
+## Backend API
 
-Application logic · database access
+## Application logic · database access
 
 The SPA model made it easier to create application-like experiences: dashboards, interactive editors, and rich management systems.
 
@@ -259,12 +215,6 @@ Important technologies and developments:
 | TypeScript              | Static typing for JavaScript              |
 | Webpack and Babel       | Bundling and transforming code            |
 
-![](https://www.google.com/s2/favicons?domain=https://blog.riadkilani.com\&sz=32)
-
-Riad Kilani
-
-+1
-
 Two important ideas emerged:
 
 1. Declarative UI: describe what the interface should look like for a given state.
@@ -279,17 +229,11 @@ The industry discovered that putting more work in the browser was not always the
 
 A JavaScript-heavy SPA could be powerful but slow to start, especially on weaker devices or slow networks. Developers increasingly combined browser rendering with HTML generated ahead of time or on the server.
 
-![](https://www.google.com/s2/favicons?domain=https://blog.riadkilani.com\&sz=32)
-
-Riad Kilani
-
-+1
-
 Three important rendering strategies became central:
 
 ### CSR — Client-Side Rendering
 
-Browser-focused
+## Browser-focused
 
 The browser downloads JavaScript, which builds much of the interface.
 
@@ -297,7 +241,7 @@ Common in interactive dashboards and application-style interfaces.
 
 ### SSR — Server-Side Rendering
 
-Server-generated HTML
+## Server-generated HTML
 
 The server generates HTML for a request, and the browser displays it before or while JavaScript adds interactivity.
 
@@ -305,7 +249,7 @@ Useful for content-heavy pages, personalized pages, and faster initial display i
 
 ### SSG — Static Site Generation
 
-Build-time HTML
+## Build-time HTML
 
 Pages are generated ahead of time and delivered as static files, often through a CDN.
 
@@ -321,7 +265,7 @@ Modern frontend development is not simply about choosing React or another framew
 
 Some major trends include:
 
-* Modern build tools: Vite and other tools improve development speed and production builds.
+* **Modern build tools:** Vite and other tools improve development speed and production builds.
 
 * Advanced CSS: container queries, nesting, cascade layers, and improved layout capabilities.
 
@@ -334,12 +278,6 @@ Some major trends include:
 * AI-assisted development: helps developers explore code, generate tests, debug, and prototype.
 
 These trends do not mean every project should use every new technology. Frameworks and rendering approaches are tools for different requirements, not successive replacements that make all earlier approaches obsolete.
-
-![](https://www.google.com/s2/favicons?domain=https://blog.riadkilani.com\&sz=32)
-
-Riad Kilani
-
-+1
 
 ## 9. The deeper evolution: six major changes
 
@@ -402,12 +340,6 @@ For example, when a user adds a student:
 
 This architecture separates the user interface from business logic and persistent storage.
 
-![](https://www.google.com/s2/favicons?domain=https://developer.mozilla.org\&sz=32)
-
-MDN
-
-+1
-
 ## 11. A practical learning roadmap
 
 You do not need to master the entire frontend ecosystem before starting backend development.
@@ -429,10 +361,10 @@ Once you understand the fundamentals, learn TypeScript and React or another fram
 ```
 For structured tutorials, the MDN Web Docs frontend learning curriculum is a good starting point: [Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development).
 
-My recommendation: learn frontend development in two layers. 
+My recommendation: learn frontend development in two layers.
 
-First, understand the browser platform itself—HTML, CSS, JavaScript, DOM, and HTTP. 
+First, understand the browser platform itself—HTML, CSS, JavaScript, DOM, and HTTP.
 
-Then study frameworks, build tools, and rendering architectures. 
+Then study frameworks, build tools, and rendering architectures.
 
 That order will help you understand why modern tools exist rather than merely memorizing their APIs.

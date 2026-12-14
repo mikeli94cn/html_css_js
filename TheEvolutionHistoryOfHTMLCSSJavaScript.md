@@ -14,11 +14,9 @@ Together, they transformed the Web from a collection of static documents into in
 
 ![File Badge.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/GNBha2vzTCUIj0wsBkJC7pS5-VYYsJbImxvhljyjO-jCPm6Cg3tdIvlydhY6DKZTjA8xluquAqtyCuA6luziv7APOPIwH1cUwnWHQjTN_tPl3rCN1L5PiNTVTJ607X5t9BmGuT-pZtq2Dj1fFkq1q8DXT6IFCPMtMKfxXsTxhhU?purpose=inline)
 
-
-
 ## HTML — Structure
 
-HyperText Markup Language
+## HyperText Markup Language
 
 Describes headings, paragraphs, links, images, forms, tables, and the semantic structure of a page.
 
@@ -26,11 +24,9 @@ Example: “This is a heading.”
 
 ![File logo.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/2MK3wvo41L0TqnyB_4dXtB__7ByYTDVzc_MxMXeZqrv2RuXuHrxTN7eNgAtgi5butKk_L5w2i8j-x0HsTh76g6rGt32a0zzLV-7JCy6X-LJ75Q8dQUmNdMT2prjsNCX-5OxqExjFvKdpVvn8agk5oEm0iOEJvd71HF_a1LRm6cQ?purpose=inline)
 
-
-
 ## CSS — Presentation
 
-Cascading Style Sheets
+## Cascading Style Sheets
 
 Defines colors, fonts, spacing, positioning, animations, responsive layouts, and visual effects.
 
@@ -38,11 +34,9 @@ Example: “Make this heading blue and large.”
 
 ![Dennis Kimathi](https://images.openai.com/static-rsc-4/SF-KlNcjvFUGR_fVXP9cFr11MXGad3j3QLhw7uWB-8kxb-7cyhUL3ytzBasE8nuJ95yNkQM-yOwaaUONIRlkMyvJT8EU45GS7D_9vxd9S2HbE9_pd_xiW8hqp2Wo7qs0aMbn1bDomqGm-x6pvRYAaQNiohmbtUWF7SCY-jbeJ-0?purpose=inline)
 
-
-
 ## JavaScript — Behavior
 
-A programming language
+## A programming language
 
 Handles calculations, user events, dynamic content, network requests, and application logic.
 
@@ -54,37 +48,37 @@ A simple analogy is a house: HTML provides its structure, CSS determines its app
 
 ### 1989–91
 
-The birth of the Web and HTML
+## The birth of the Web and HTML
 
 Tim Berners-Lee proposed the World Wide Web in 1989 and developed its first implementation around 1990–1991. HTML provided a way to structure documents and connect them through hyperlinks.
 
 ### 1993–95
 
-The Web becomes popular
+## The Web becomes popular
 
 Browsers such as Mosaic helped popularize the Web. HTML grew to support richer documents, while JavaScript and early CSS emerged to address the limitations of static pages and basic presentation.
 
 ### 1995–99
 
-Dynamic pages and separation of presentation
+## Dynamic pages and separation of presentation
 
 JavaScript appeared in Netscape Navigator in 1995. CSS1 became a W3C Recommendation in 1996, and HTML 4.01 followed in 1999. Web pages increasingly supported interaction, richer layouts, and better separation of content from styling.
 
 ### 2000–09
 
-The Web becomes an application platform
+## The Web becomes an application platform
 
 AJAX enabled pages to exchange data without reloading the entire document. CSS2 and CSS2.1 improved styling capabilities, while JavaScript libraries such as jQuery simplified browser compatibility and DOM manipulation.
 
 ### 2010–16
 
-HTML5, modern CSS, and modern JavaScript
+## HTML5, modern CSS, and modern JavaScript
 
 HTML5 introduced important native capabilities for audio, video, graphics, and semantic elements. CSS3-era modules brought features such as media queries, transitions, and flexible layouts. ECMAScript 2015 (ES6) introduced major language improvements, including classes, modules, promises, and arrow functions.
 
 ### 2017–present
 
-The modern Web platform
+## The modern Web platform
 
 HTML, CSS, and JavaScript continue to evolve through standards and browser implementations. Responsive design, accessibility, CSS Grid, modern JavaScript modules, web APIs, TypeScript, and frontend frameworks support increasingly complex applications.
 
@@ -102,23 +96,17 @@ HTML was originally designed to organize scientific documents and link them toge
 | HTML5, 2008 onward          | Richer semantics, audio, video, graphics, and application APIs      |
 | Living Standard, modern era | Continuous evolution rather than waiting for a new numbered version |
 
-Sources: W3C's [HTML 4.01 specification](https://www.w3.org/TR/html4/?utm_source=chatgpt.com) and [HTML history](https://www.w3.org/html/wg/wiki/History?utm_source=chatgpt.com).
-
-![](https://www.google.com/s2/favicons?domain=https://www.w3.org\&sz=32)
-
-W3C
-
-+2
+Sources: W3C's [HTML 4.01 specification](https://www.w3.org/TR/html4/) and [HTML history](https://www.w3.org/html/wg/wiki/History).
 
 The important conceptual evolution was:
 
-* First: Write a document and link it to other documents.
+* **First:** Write a document and link it to other documents.
 
-* Then: Create richer pages containing tables, images, and forms.
+* **Then:** Create richer pages containing tables, images, and forms.
 
-* Later: Give elements meaningful semantics and support multimedia.
+* **Later:** Give elements meaningful semantics and support multimedia.
 
-* Today: Use HTML as the document structure for full-scale web applications.
+* **Today:** Use HTML as the document structure for full-scale web applications.
 
 One important distinction: HTML5 is not a completely separate language from HTML. Modern HTML continues to evolve, and developers generally do not need to specify a particular numbered HTML version when creating a new page.
 
@@ -130,41 +118,29 @@ CSS introduced a more systematic approach: describe the appearance separately fr
 
 ![Cuál fue la primera página web que se pudo visitar hace 30 años - Meristation](https://images.openai.com/static-rsc-4/NpGAzDAwvDwWLEW0fZ3MPrS0rfIftzUxhtwq3_I29NyQKsHkbHMD5qlQrvTBhBSJmaB9j0a3Lf9fdEaQbrpm5H3CGqKYm24nKO0SEMMYYWU9lMYCGiijlgYJ75Jr90xXOK1zuDc92v_606V8xUh3PNTxdj8woMS4ZZQHCUi4IPc?purpose=inline)
 
-
-
-1990s — Basic styling
+## 1990s — Basic styling
 
 CSS1 (1996) introduced core properties for fonts, colors, text, margins, and spacing. It encouraged separating content from presentation.
 
 ![Browser Zoom Comparison | AlastairC](https://images.openai.com/static-rsc-4/uzA8TaQFcvMuh4Zu_No3pVk1wOQzCKpzTSTB_kYBSY19k6rEe0T7WAhoLtclkyMpgkmm727z64GUOhHRODNG_yeVbMe6dQ6FXu-ianToQ4kmwj_JFLT9O_R_qLeDZNt4R46uJlhQ2GMdoZqqQq_rcJnLXVt9r02ZWVfyQ1TxNlM?purpose=inline)
 
-
-
-2000s — Layout and design
+## 2000s — Layout and design
 
 CSS2 and CSS2.1 expanded positioning, media-specific styling, and other layout capabilities. Developers built increasingly sophisticated sites, although layout techniques could be cumbersome.
 
 ![Headstart Website Page Template for Webflow | Web design tools, Templates, Responsive website template](https://images.openai.com/static-rsc-4/ZP8-Q9SN4JyEwrrM2jS285E0KtMo3UdL2J8L5VFth3GAt1EcUtIlMLyGifyX00b7TLRsC_gQ_wYAhICHiXBENWkCKXHyGx0wAITj8x68ZYRrePilLnYVpcreG4tVuSyNU1r2FGVtSV-g0SjNs_wWt-aq0I5wWI0Ravy8N7nGWHg?purpose=inline)
 
-
-
-2010s — Responsive and flexible layouts
+## 2010s — Responsive and flexible layouts
 
 Media queries, Flexbox, CSS Grid, transitions, and animations made responsive interfaces much easier to create.
 
 ![Ascend Creative | Elevate Your Digital Impact with Strategic Digital Solutions](https://images.openai.com/static-rsc-4/b2xQz_CjwXUSiRPH69zOa3eio1ZpUUZvh8I49KDJlImRQ_iTLZ7sv7pAXZnszD9IaPoX4Hqj9ojyspK1ZmTMvSQFccB0w2nrtTxf37a6h6qhYyYZiy8iCoZOD6Fon5tI52CYI7Mca6jVWir_aUjcQLzT45u29WrDdzvGYmGH2HQ?purpose=inline)
 
-
-
-2020s onward — A more capable design language
+## 2020s onward — A more capable design language
 
 CSS continues to develop with features such as container queries, cascade layers, nesting, and more expressive selectors and layout systems.
 
 Unlike HTML, CSS did not develop as a succession of complete, monolithic versions. The term CSS3 describes a period of modular development in which different CSS features progress independently. There is no single finished CSS3 version that all modern CSS has to fit into.
-
-![](https://www.google.com/s2/favicons?domain=https://www.w3.org\&sz=32)
-
-W3C Wiki
 
 The conceptual evolution was:
 
@@ -189,17 +165,13 @@ It was created by Brendan Eich at Netscape in 1995. Despite the similar names, J
 
 The ECMAScript standard is maintained through the ECMA-262 specification. JavaScript is the most widely known implementation of that standard.
 
-![](https://www.google.com/s2/favicons?domain=https://www.w3.org\&sz=32)
-
-HTML WG Wiki
-
 JavaScript's most important evolutionary stages were:
 
 ### Stage 1 — Browser scripting
 
 Respond to clicks, validate forms, and display simple messages.
 
-JavaScript
+## JavaScript
 
 ```
 alert("Hello, world!");
@@ -209,7 +181,7 @@ alert("Hello, world!");
 
 Modify the document's elements and content without reloading the whole page.
 
-JavaScript
+## JavaScript
 
 ```
 document.querySelector("h1").textContent = "Welcome!";
@@ -219,7 +191,7 @@ document.querySelector("h1").textContent = "Welcome!";
 
 Use modules, asynchronous operations, and reusable abstractions.
 
-JavaScript
+## JavaScript
 
 ```
 async function loadUsers() {
@@ -241,13 +213,13 @@ Here is a small example you can run directly in a browser. It combines all three
 
 This is a live demonstration of HTML, CSS, and JavaScript working together.
 
-Change headingDark theme
+## Change headingDark theme
 
 Try the buttons to see how JavaScript changes the displayed content and styling.
 
 The underlying code is straightforward:
 
-HTML
+## HTML
 
 ```
 <!DOCTYPE html>
@@ -309,15 +281,15 @@ These layers solve different problems. React, for example, helps organize user i
 
 Since you're also learning Java backend development, I recommend learning the frontend technologies in this order:
 
-1. HTML first: Learn semantic elements, links, images, forms, tables, and page structure.
+1. **HTML first:** Learn semantic elements, links, images, forms, tables, and page structure.
 
-2. CSS second: Learn selectors, the box model, display, positioning, Flexbox, Grid, and responsive design.
+2. **CSS second:** Learn selectors, the box model, display, positioning, Flexbox, Grid, and responsive design.
 
-3. JavaScript third: Learn variables, types, functions, arrays, objects, DOM manipulation, events, promises, `async`/`await`, and modules.
+3. **JavaScript third:** Learn variables, types, functions, arrays, objects, DOM manipulation, events, promises, `async`/`await`, and modules.
 
-4. HTTP and APIs: Learn how JavaScript sends requests to a backend and receives JSON from a Java Spring Boot REST API.
+4. **HTTP and APIs:** Learn how JavaScript sends requests to a backend and receives JSON from a Java Spring Boot REST API.
 
-5. Frameworks afterward: Learn TypeScript and a frontend framework such as React when you can already build a small application with plain JavaScript.
+5. **Frameworks afterward:** Learn TypeScript and a frontend framework such as React when you can already build a small application with plain JavaScript.
 
 Your first full-stack practice project could be a Student Management System: HTML and CSS provide the interface, JavaScript handles form interactions, and Spring Boot provides the REST API and business logic.
 
