@@ -1,6 +1,7 @@
 Here is a targeted cheat sheet for [VS Code](https://code.visualstudio.com/), optimized specifically for Front-End Development (HTML, CSS, JavaScript, and TypeScript).
 
 ## 🎨 Front-End Power Shortcuts
+
 These shortcuts speed up the specific workflows of building UI and styling elements.
 
 | Action | Windows / Linux | macOS |
@@ -12,8 +13,8 @@ These shortcuts speed up the specific workflows of building UI and styling eleme
 | Show CSS/JS Suggestions / Auto-complete | Ctrl + Space | ⌃ + Space |
 | Show Hover Definition (See CSS specs or JS types) | Ctrl + K then Ctrl + I | ⌘ + K then ⌘ + I |
 
-
 ## 🔍 Search & UI Navigation
+
 Quickly jump between your components, stylesheets, and assets.
 
 | Action | Windows / Linux | macOS |
@@ -25,8 +26,8 @@ Quickly jump between your components, stylesheets, and assets.
 | Toggle Integrated Terminal (For npm, Vite, or Next.js) | `Ctrl + `` | `⌃ + `` |
 | Toggle Sidebar (Hide/Show Explorer panel) | Ctrl + B | ⌘ + B |
 
-
 ## ✍️ Multi-Cursor & Code Editing
+
 Write layout variations or rename multiple classes simultaneously.
 
 | Action | Windows / Linux | macOS |
@@ -38,22 +39,20 @@ Write layout variations or rename multiple classes simultaneously.
 | Duplicate Line Up / Down | Shift + Alt + Up / Down | ⇧ + ⌥ + Up / Down |
 | Toggle Line Comment (<!-- --> or /* */ or //) | Ctrl + / | ⌘ + / |
 
-
 ## ⚡ Recommended Extensions for Front-End
+
 If you want to turn VS Code into the ultimate front-end environment, install these from the Extensions tab (Ctrl+Shift+X / ⌘+⇧+X):
 
-* Prettier - Code formatter: Automatically fixes alignment, quotes, and semi-colons on save.
-* Live Server: Spawns a local development server with live reload for static HTML/CSS/JS.
-* Tailwind CSS IntelliSense: Adds autocomplete, linting, and hover previews for Tailwind utility classes.
-* Auto Rename Tag: Automatically renames paired HTML/XML tags when you change the opening or closing one.
-
-Would you like me to generate a configuration file (settings.json) to automatically format your code on save, or do you want a printable Markdown file of these shortcuts?
+* **Prettier - Code formatter:** Automatically fixes alignment, quotes, and semi-colons on save.
+* **Live Server:** Spawns a local development server with live reload for static HTML/CSS/JS.
+* **Tailwind CSS IntelliSense:** Adds autocomplete, linting, and hover previews for Tailwind utility classes.
+* **Auto Rename Tag:** Automatically renames paired HTML/XML tags when you change the opening or closing one.
 
 ---
 
 # How to Install Visual Studio Code (VS Code) on Ubuntu
 
-**Visual Studio Code (VS Code)** is a free, lightweight code editor developed by [Microsoft](https://www.microsoft.com?utm_source=chatgpt.com).
+**Visual Studio Code (VS Code)** is a free, lightweight code editor developed by [Microsoft](https://www.microsoft.com).
 
 It supports Java, Python, JavaScript, TypeScript, C/C++, HTML, CSS, and many other programming languages.
 
@@ -144,7 +143,7 @@ code .
 
 Official installation instructions:
 
-[Visual Studio Code on Linux](https://code.visualstudio.com/docs/setup/linux?utm_source=chatgpt.com)
+[Visual Studio Code on Linux](https://code.visualstudio.com/docs/setup/linux)
 
 ---
 
@@ -156,7 +155,7 @@ If you prefer a graphical installation, you can download the official `.deb` pac
 
 Visit the official download page:
 
-[Download Visual Studio Code](https://code.visualstudio.com/download?utm_source=chatgpt.com)
+[Download Visual Studio Code](https://code.visualstudio.com/download)
 
 Choose **.deb (Debian, Ubuntu)** and select the appropriate architecture.
 
